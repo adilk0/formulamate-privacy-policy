@@ -1,178 +1,218 @@
 # 🔒 Privacy Policy — FormulaMate
 
-> **FormulaMate** is a productivity-focused Android app providing Excel formulas, scripts, and smart work tips.  
-> This document explains how data is handled when you use the app.
+> **FormulaMate** is an offline-first Android productivity app providing Excel formulas, automation scripts, Notepad++ tips, and interactive practice challenges.
 
-📅 **Last updated:** December 13, 2025
+📅 **Last updated:** December 12, 2026
 
 ---
 
 ## 📌 Overview
 
-FormulaMate (“the app”, “we”, “our”) is developed by **Adil Khan**.  
-We respect your privacy and are committed to transparency.
+FormulaMate (“the app”, “we”, or “our”) is developed by **Adil Khan**.
 
-✅ No user accounts  
-✅ No forced sign-in  
-✅ No backend servers by default  
+We respect your privacy and aim to minimize unnecessary data collection.
 
-By using FormulaMate, you agree to the practices described below.
+✅ No user accounts or registration  
+✅ No mandatory sign-in  
+✅ Offline learning and smart search  
+✅ No developer-operated backend for core features  
+✅ User-controlled history and favourites  
+
+Internet access may be required for advertisements and purchases.
 
 ---
 
 ## 📥 1. Information We Collect
 
-### ✉️ 1.1 Information You Provide
-- FormulaMate does **not** require registration or login.
-- We do **not** ask for your name, phone number, or address.
-- If you contact us via email, your email address is used **only to reply**.
+### Information You Provide
+
+FormulaMate does not directly request your name, phone number, address, password, or payment credentials.
+
+If you contact us by email, your email address and message may be used to respond to enquiries and provide support.
+
+### Automatically Collected Information
+
+FormulaMate uses **Google AdMob** for banner, interstitial, rewarded, and app-open advertisements.
+
+Google and its advertising partners may collect or process:
+
+- Advertising ID and device identifiers
+- IP address and approximate location
+- App interactions and advertisement engagement
+- Crash reports and diagnostics
+
+This information may be used or shared for advertising, measurement, fraud prevention, security, and service improvement.
+
+🔗 [Google Privacy Policy](https://policies.google.com/privacy)  
+🔗 [Google Advertising Policy](https://policies.google.com/technologies/ads)
 
 ---
 
-### 📊 1.2 Automatically Collected (Non-Personal) Data
-FormulaMate uses **Google AdMob** to show ads (banner, interstitial, rewarded).
+## 🗂 2. Local Storage and Offline Features
 
-Ad networks may collect:
-- Advertising ID
-- IP address & approximate location (non-GPS)
-- App interaction & ad engagement data
-- Crash reports & diagnostics
+FormulaMate processes its core educational content and search functionality locally.
 
-🔍 **Why this data is used**
-- Serve and measure ads
-- Prevent fraud
-- Improve app performance & stability
+Information stored on your device may include:
 
-🔗 Google Ads policy:  
-https://policies.google.com/technologies/ads
+- Favourite formulas and scripts
+- Formula history and saved outputs
+- Activity timestamps
+- Search and filter preferences
+- Light and Dark theme preferences
+- Notification settings
+- Pro activation status and expiry
 
----
+Data is stored using SQLite, SharedPreferences, and Android's app-private storage.
 
-### 🎥 1.3 Rewarded Ads
-When you watch a rewarded ad:
-- The ad network verifies ad completion
-- Anonymous data may be processed for reward validation
+This information is not uploaded to a developer-operated server as part of the app's core functionality.
 
-🚫 FormulaMate does **not** track individual viewing behavior.
+Android system backups may include local data, depending on device and app settings.
 
 ---
 
-## 🔔 2. Notifications
+## 🧠 3. Practice and Challenges
 
-FormulaMate may send **optional daily notifications** to remind you about a featured formula or script.
+FormulaMate provides interactive quizzes, practice exercises, and challenges to improve your Excel and productivity skills.
 
-🔔 **Notification details:**
-- Notifications are scheduled **locally on your device**
-- No personal data is sent to any server
-- Notifications do **not** contain ads or tracking links
+Practice information may include:
 
-📱 **Permissions:**
-- On Android 13+, notification permission is requested explicitly
-- You can enable or disable notifications anytime from device settings
+- Selected answers
+- Correct and incorrect responses
+- Quiz scores and results
+- Challenge completion and learning progress
 
-🚫 FormulaMate does **not** track notification opens or interactions.
+Answer validation and score calculations are performed locally. Where practice progress is saved, it is stored on your device.
 
----
-
-## ⚙️ 3. How We Use Information
-
-Collected data is used only to:
-
-- 📢 Display ads via Google AdMob
-- 🔓 Unlock temporary Pro features (rewarded ads)
-- ♻️ Restore Pro purchases via Google Play
-- 🔔 Show optional daily notifications
-- 🛠 Improve app performance and stability
-- 🛡 Prevent abuse and fraud
-
-❌ We do **not** sell, rent, or trade personal data.
+FormulaMate does not require an account or upload individual practice results to a developer-operated server.
 
 ---
 
-## 💳 4. One-Time Pro Purchase (In-App Purchase)
+## 📢 4. Advertisements and Rewarded Pro
 
-FormulaMate offers an optional **one-time Pro upgrade** using **Google Play Billing**.
+FormulaMate uses Google AdMob to support free access.
 
-✔ Secure payment handled by Google  
-✔ No payment details stored by FormulaMate  
-✔ Purchases linked to your Google Play account  
-✔ Pro can be restored after reinstall  
+Advertisements may be personalized or non-personalized depending on your privacy choices, location, and applicable consent requirements.
 
-🚫 We never see your card details, UPI info, or transaction IDs.
+Users can voluntarily watch rewarded advertisements to unlock **2 hours of Pro access**.
 
----
+Reward completion is processed by AdMob, while Pro activation and expiry information are stored locally.
 
-## 🗂 5. Pro Features & Local Storage
+Google may process advertisement interaction data under its own privacy policy.
 
-When Pro is unlocked (rewarded ad or purchase):
-- Minimal data (Pro status / expiry) is saved locally
-- Stored using Android’s secure `SharedPreferences`
-
-📍 This data:
-- Lives **only on your device**
-- Is **never sent** to our servers
+🔗 [Manage advertising preferences](https://myadcenter.google.com/)
 
 ---
 
-## 👶 6. Children’s Privacy
+## 💳 5. Lifetime Pro Purchase
 
-FormulaMate is **not intended for children under 13**.
+FormulaMate offers an optional **one-time Lifetime Pro upgrade** through Google Play Billing.
 
-We do not knowingly collect personal data from children.  
-If you believe a child has shared personal information, please contact us.
+- Payments are handled securely by Google Play.
+- No recurring subscription is required.
+- Eligible purchases can be restored after reinstalling.
+- Purchase identifiers, tokens, and status may be processed to activate or restore Pro access.
 
----
+FormulaMate does not directly collect your card details, UPI credentials, banking passwords, or payment security codes.
 
-## 🔐 7. Security Practices
-
-We follow standard Android security practices:
-
-- 🔑 No passwords or user accounts stored
-- 💰 Payments handled entirely by Google Play
-- 📱 Local data protected by Android OS security
+🔗 [Google Privacy Policy](https://policies.google.com/privacy)
 
 ---
 
-## 🎛 8. Your Choices
+## 🔔 6. Notifications and Content Sharing
 
-You are always in control:
+### Notifications
 
-- Disable personalized ads:  
-  👉 https://adssettings.google.com
-- Enable or disable notifications from device settings
-- Unlock features via rewarded ads or Pro purchase
-- Uninstall the app to remove all local data
+FormulaMate may provide optional daily notifications featuring formulas, scripts, and educational tips.
 
----
+Notifications are scheduled locally and can be disabled through Android settings.
 
-## 🔄 9. Policy Updates
+### Copy and Share
 
-This Privacy Policy may be updated to reflect:
-- New features
-- Policy changes
-- Legal requirements
+Content is copied to your clipboard or shared only when you initiate the corresponding action.
 
-🗓 Updates will be shown by changing the **“Last updated”** date above.
+Shared content is subject to the privacy policy of the receiving application.
+
+FormulaMate does not continuously monitor your clipboard.
 
 ---
 
-## 📬 10. Contact Us
+## 🔐 7. Data Security and Sharing
 
-For questions, feedback, or requests:
+FormulaMate uses Android's application sandboxing and app-private storage to help protect local information.
+
+We do not independently sell or rent personal information.
+
+Third-party services, including Google AdMob and Google Play Billing, may process and share information according to their respective privacy policies.
+
+These services may process information outside your country.
+
+Information may also be disclosed when required by applicable law.
+
+---
+
+## 🗑 8. Data Retention and Your Choices
+
+Local information generally remains on your device until deleted or application storage is cleared.
+
+You can:
+
+- Delete individual or multiple history entries
+- Clear all history
+- Remove favourites
+- Disable notifications
+- Manage advertising preferences
+- Clear application storage
+- Uninstall the app
+
+To remove locally stored data:
+
+**Android Settings → Apps → FormulaMate → Storage → Clear Data**
+
+System backups and previously shared information may not be removed by clearing application storage.
+
+Support emails may be retained as necessary to resolve enquiries or meet legal obligations.
+
+Third-party data retention is governed by the respective service providers.
+
+You may contact us to request access, correction, or deletion of information provided directly to us, subject to applicable laws.
+
+FormulaMate does not create user accounts, so account deletion is not required.
+
+---
+
+## 👶 9. Children's Privacy
+
+FormulaMate is not specifically directed at children under 13.
+
+We do not knowingly request personal information directly from children under 13.
+
+Parents or guardians may contact us regarding information provided by a child.
+
+---
+
+## 📬 10. Policy Updates and Contact
+
+This Privacy Policy may be updated to reflect new features, changes in data practices, or legal requirements.
+
+Changes will be reflected in the **Last updated** date above.
+
+For privacy questions, feedback, or data-related requests:
 
 **Developer:** Adil Khan  
-📧 **Email:** formulamate786@gmail.com  
-
-We welcome suggestions for new formulas, scripts, and features.
+**Application:** FormulaMate  
+**Package:** com.formulamate.app  
+**Email:** formulamate786@gmail.com  
 
 ---
 
-## ✅ Summary
+## ✅ Privacy Summary
 
-- Ads powered by **Google AdMob**
-- Payments handled by **Google Play Billing**
-- Optional daily notifications
-- No login, no backend servers
-- Privacy-first design
+- 📱 Core features work offline
+- 🧠 Practice and challenges are processed locally
+- ⭐ Favourites and history are stored locally
+- 🔍 Search does not require an online account
+- 📢 Advertisements are powered by Google AdMob
+- 💳 Purchases are handled by Google Play
+- 🔒 No mandatory registration or sign-in
 
-Thank you for using **FormulaMate** 🚀
+**Thank you for using FormulaMate! 🚀**
